@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AudioPro - Professional Audio Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" data-section="home">ConvertPro</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-section="audio">Audio Tools</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <h1>AudioPro Suite</h1>
+            <p>Professional audio conversion platform. Convert audio files to WAV format and generate speech from text with enterprise-grade quality and crystal-clear output.</p>
+            <div class="home-features">
+                <div class="feature-card">
+                    <h3>🎵 Audio Conversion</h3>
+                    <p>Convert audio files from various formats (MP3, M4A, FLAC) to high-quality WAV format with lossless quality preservation and professional-grade processing.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎤 Text-to-Speech</h3>
+                    <p>Generate natural-sounding speech from text using advanced synthesis technology. Perfect for creating voiceovers, podcasts, and audio content.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audio Section -->
+        <section id="audio" class="section">
+            <h2>🎵 Professional Audio Suite</h2>
+            <div class="tool-section">
+                <div class="conversion-tool">
+                    <h3>Audio File Conversion</h3>
+                    <div class="drop-zone" id="dropZone">
+                        <p>🎵 Drag & drop your audio file here or click to browse</p>
+                        <small style="color: #94a3b8; margin-top: 0.5rem; display: block;">Supports MP3, WAV, M4A, FLAC, and more</small>
+                    </div>
+                    <input type="file" id="audioFile" accept="audio/*">
+                    <button id="convertBtn" disabled>Convert to WAV</button>
+                </div>
+
+                <div class="conversion-tool">
+                    <h3>Text-to-Speech Generator</h3>
+                    <textarea id="textInput" placeholder="Enter your text here... Transform written content into natural-sounding speech with our advanced TTS engine." rows="6"></textarea>
+                    <button id="convertTextBtn" disabled>Generate Speech</button>
+                </div>
+            </div>
+        </section>
+
+
+
+        <div id="downloadLink" style="display: none; text-align: center; margin-top: 2rem;">
+            <a download="converted.wav" style="display: inline-block;">Download Converted File</a>
+        </div>
+        <div id="status" style="display: none;"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

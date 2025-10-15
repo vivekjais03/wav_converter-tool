@@ -1,0 +1,28 @@
+# TODO for Multi-Tool Converter Website
+
+- [x] Create index.html: HTML structure with file input, convert button, and download link.
+- [x] Create script.js: JavaScript to handle file upload, decode audio using Web Audio API, encode to WAV, and set up download.
+- [x] Create styles.css: Basic CSS styling.
+- [x] Improve UI: Make it premium with better colors, gradients, and layout.
+- [x] Add drag and drop: Implement drag and drop for file upload.
+- [x] Update script.js: Add drag and drop event handlers.
+- [x] Make mobile responsive: Add media queries for smaller screens.
+- [x] Add text to speech feature: Allow converting text (like meeting summaries) to WAV.
+- [x] Enhance design: Added animations, icons, better shadows, and visual improvements.
+- [x] Add document conversion sections: Word to PDF, PDF to Word, PDF merge with proper headings.
+- [x] Implement Word to PDF conversion using client-side libraries.
+- [x] Implement PDF to Word conversion using pdf-parse and DOCX generation.
+- [x] Implement PDF merging using pdf-lib.
+- [x] Update script.js for document handling and conversions.
+- [x] Update styles.css for new sections and maintain consistency.
+- [x] Add proper navbar with navigation between Home, Audio Tools, and Document Tools sections.
+- [x] Implement navigation functionality to switch between sections.
+- [x] Update styles for navbar and section visibility.
+- [x] Redesign UI with premium light theme, glassmorphism effects, and modern typography.
+- [x] Enhance mobile responsiveness with improved breakpoints and mobile menu.
+- [x] Add premium animations, hover effects, and visual improvements.
+- [x] Improve color visibility and text formatting for better readability.
+- [x] Test all new features for functionality and responsiveness.
+- [x] Add mobile hamburger menu toggle for navigation.
+- [x] Update CSS for mobile menu toggle button and animations.
+- [x] Update JavaScript to handle mobile menu toggle functionality.
